@@ -1,0 +1,99 @@
+.hero { position: relative; height: 320px; display: flex; align-items: flex-end; overflow: hidden; }
+.heroImg { position: absolute; inset: 0; }
+.heroOv { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(26,79,138,.92) 0%, rgba(26,79,138,.65) 100%); }
+.heroContent { position: relative; z-index: 2; padding: 36px 48px; }
+.eyebrow { display: flex; align-items: center; gap: 9px; margin-bottom: 12px; }
+.eyeBar { width: 28px; height: 3px; background: #F97316; }
+.eyebrow span { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .16em; color: #F97316; }
+.h1 { font-family: var(--fd); font-size: 44px; font-weight: 800; color: white; margin-bottom: 8px; }
+.heroP { font-size: 15px; color: rgba(255,255,255,.65); font-weight: 300; }
+
+.layout { display: grid; grid-template-columns: 240px 1fr; gap: 0; max-width: 1100px; margin: 0 auto; padding: 40px 48px 80px; }
+
+.sidebar { position: sticky; top: 80px; align-self: start; padding-right: 28px; }
+.sideTitle { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; color: var(--s500); margin-bottom: 10px; }
+.sideLink { display: flex; align-items: center; gap: 8px; padding: 8px 0; font-size: 12.5px; color: var(--s500); text-decoration: none; border-bottom: 0.5px solid var(--s100); transition: color .12s; }
+.sideLink:hover { color: var(--b900); }
+.sideNum { font-size: 10px; font-family: 'Courier New', monospace; color: var(--b500); font-weight: 700; min-width: 36px; }
+.sidePortail { margin-top: 16px; }
+.portailBtn { display: block; padding: 10px 14px; background: var(--o600); color: white; border-radius: 5px; font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; text-decoration: none; text-align: center; transition: background .15s; }
+.portailBtn:hover { background: #C94308; }
+
+.main { border-left: 1px solid var(--s100); padding-left: 40px; }
+.sec { margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--s100); scroll-margin-top: 90px; }
+.sec:last-child { border-bottom: none; }
+.secEye { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+.secBar { width: 24px; height: 3px; background: var(--o400); flex-shrink: 0; }
+.secEye span { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--o400); }
+.sh2 { font-family: var(--fd); font-size: 30px; font-weight: 800; color: var(--s900); margin-bottom: 14px; }
+.sp { font-size: 14px; color: var(--s500); line-height: 1.75; max-width: 560px; }
+
+.laboGrid { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px; margin-top: 20px; }
+.laboCard { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.laboImg { height: 120px; position: relative; }
+.laboOv { position: absolute; inset: 0; background: rgba(26,79,138,.5); }
+.laboBody { padding: 14px; }
+.laboDept { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--b700); margin-bottom: 5px; }
+.laboName { font-family: var(--fd); font-size: 14px; font-weight: 700; color: var(--s900); line-height: 1.35; margin-bottom: 8px; }
+.laboMeta { display: flex; gap: 14px; font-size: 11.5px; color: var(--s500); font-weight: 500; }
+
+.pubFilters { display: flex; gap: 0; border: 1px solid var(--border); border-radius: 5px; overflow: hidden; width: fit-content; margin-bottom: 16px; margin-top: 16px; }
+.pflt { padding: 7px 16px; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; border: none; background: white; cursor: pointer; color: var(--s500); border-right: 1px solid var(--border); font-family: var(--fb); transition: all .12s; }
+.pflt:last-child { border-right: none; }
+.pflt.on { background: var(--b900); color: white; }
+.pflt:hover:not(.on) { background: var(--b100); color: var(--b900); }
+.pubList { border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+.pubItem { padding: 14px 18px; border-bottom: 1px solid var(--border); transition: background .12s; cursor: pointer; }
+.pubItem:last-child { border-bottom: none; }
+.pubItem:hover { background: var(--s100); }
+.pubType { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--b700); margin-bottom: 4px; }
+.pubTitle { font-size: 13.5px; font-weight: 600; color: var(--s900); margin-bottom: 4px; line-height: 1.4; }
+.pubMeta { font-size: 11.5px; color: var(--s500); }
+
+.manifGrid { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px; margin-top: 20px; }
+.manifCard { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; text-decoration: none; display: block; transition: all .2s; }
+.manifCard:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.08); }
+.manifImg { height: 130px; position: relative; overflow: hidden; }
+.manifOv { position: absolute; inset: 0; background: rgba(15,23,42,.35); }
+.manifBody { padding: 14px; }
+.manifStatus { display: inline-block; padding: 2px 8px; font-size: 10px; font-weight: 700; border-radius: 3px; margin-bottom: 6px; }
+.manifType { font-size: 10px; font-weight: 700; color: var(--b700); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 4px; }
+.manifTitle { font-family: var(--fd); font-size: 14px; font-weight: 700; color: var(--s900); margin-bottom: 4px; line-height: 1.35; }
+.manifMeta { font-size: 11.5px; color: var(--s500); }
+
+.docGrid { display: grid; grid-template-columns: 260px 1fr; gap: 28px; align-items: start; margin-top: 16px; }
+.docImg { position: relative; height: 200px; border-radius: 6px; overflow: hidden; }
+.docContent {}
+.docBtns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.docBtn { padding: 10px 20px; background: var(--b900); color: white; border-radius: 5px; font-size: 12px; font-weight: 700; text-decoration: none; transition: background .12s; }
+.docBtn:hover { background: var(--b700); }
+.docBtnO { padding: 10px 20px; border: 1px solid var(--border); color: var(--s700); border-radius: 5px; font-size: 12px; font-weight: 700; text-decoration: none; transition: all .12s; }
+.docBtnO:hover { background: var(--s100); }
+
+.stageGrid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 20px; }
+.stageCard { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; text-decoration: none; display: block; transition: all .2s; }
+.stageCard:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.08); }
+.stageImg { height: 100px; position: relative; overflow: hidden; }
+.stageBody { padding: 12px; }
+.stageFil { font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 3px; background: var(--b100); color: var(--b900); text-transform: uppercase; letter-spacing: .06em; }
+.stageTitle { font-size: 13px; font-weight: 600; color: var(--s900); margin: 6px 0 4px; line-height: 1.35; }
+.stageMeta { font-size: 11px; color: var(--s500); }
+
+.portailSec { position: relative; min-height: 260px; border-radius: 8px; overflow: hidden; display: flex; align-items: center; scroll-margin-top: 90px; }
+.portailImg { position: absolute; inset: 0; }
+.portailOv { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(26,79,138,.95) 0%, rgba(26,79,138,.75) 100%); }
+.portailContent { position: relative; z-index: 2; padding: 40px; }
+.portailH2 { font-family: var(--fd); font-size: 30px; font-weight: 800; color: white; margin-bottom: 12px; }
+.portailP { font-size: 14px; color: rgba(255,255,255,.65); max-width: 480px; line-height: 1.7; margin-bottom: 20px; font-weight: 300; }
+.portailCta { display: inline-block; padding: 12px 24px; background: white; color: var(--b900); border-radius: 5px; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; text-decoration: none; transition: all .15s; }
+.portailCta:hover { background: var(--b100); transform: translateY(-1px); }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; padding: 28px 20px 60px; }
+  .sidebar { position: static; padding-right: 0; padding-bottom: 28px; border-bottom: 1px solid var(--s100); margin-bottom: 28px; }
+  .main { border-left: none; padding-left: 0; }
+  .heroContent { padding: 28px 20px; }
+  .h1 { font-size: 30px; }
+  .laboGrid, .manifGrid, .stageGrid { grid-template-columns: 1fr; }
+  .docGrid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,50 @@
+.sec { padding: 76px 48px; background: var(--s100); }
+.grid {
+  display: grid; grid-template-columns: 3fr 2fr;
+  gap: 1px; border: 1px solid var(--border); border-radius: 6px;
+  overflow: hidden; background: var(--border); margin-top: 40px;
+}
+.main { background: white; cursor: pointer; transition: background .15s; overflow: hidden; text-decoration: none; display: block; }
+.main:hover { background: var(--b100); }
+.main:hover .mainImg img { transform: scale(1.04); }
+.mainImg { height: 240px; position: relative; overflow: hidden; }
+.mainImg img { transition: transform .4s; }
+.mainOv { position: absolute; inset: 0; background: linear-gradient(to top, rgba(15,23,42,.55), transparent); }
+.mainBody { padding: 22px; }
+.mainTitle { font-family: var(--fd); font-size: 20px; font-weight: 700; color: var(--s900); margin: 8px 0; line-height: 1.4; }
+.mainExcerpt { font-size: 13px; color: var(--s500); line-height: 1.65; margin-bottom: 10px; }
+.mainDate { font-size: 11.5px; color: var(--s500); font-weight: 600; }
+
+.side { display: flex; flex-direction: column; }
+.item {
+  display: flex; flex: 1;
+  background: white; cursor: pointer; transition: background .15s;
+  border-bottom: 1px solid var(--border); text-decoration: none;
+}
+.item:last-child { border-bottom: none; }
+.item:hover { background: var(--b100); }
+.item:hover .itemImg img { transform: scale(1.06); }
+.itemImg { width: 100px; min-height: 90px; position: relative; overflow: hidden; flex-shrink: 0; }
+.itemImg img { transition: transform .4s; }
+.itemBody { padding: 14px 16px; flex: 1; }
+.itemTitle { font-size: 13px; font-weight: 600; color: var(--s900); line-height: 1.4; margin: 4px 0; }
+.itemDate { font-size: 11px; color: var(--s500); font-weight: 500; }
+
+.tag {
+  display: inline-block; padding: 2px 8px;
+  font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .09em;
+  border-radius: 2px; margin-bottom: 4px;
+}
+.te { background: var(--b100); color: var(--b900); }
+.ti { background: var(--g100); color: var(--g900); }
+.ta { background: var(--o100); color: var(--o600); }
+
+.more { text-align: right; margin-top: 16px; }
+.moreLink { font-size: 13px; font-weight: 700; color: var(--b700); text-decoration: none; letter-spacing: .03em; }
+.moreLink:hover { color: var(--b900); text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .sec { padding: 56px 20px; }
+  .grid { grid-template-columns: 1fr; }
+  .mainImg { height: 200px; }
+}

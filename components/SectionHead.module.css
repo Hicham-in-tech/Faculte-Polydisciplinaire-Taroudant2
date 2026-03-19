@@ -1,0 +1,9 @@
+.wrap { margin-bottom: 0; }
+.eyebrow { display: flex; align-items: center; gap: 9px; margin-bottom: 13px; }
+.bar { width: 30px; height: 3px; background: var(--o400); flex-shrink: 0; }
+.tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .18em; color: var(--o400); }
+.h2 { font-family: var(--fd); font-size: 44px; font-weight: 800; color: var(--s900); line-height: 1.12; margin-bottom: 12px; letter-spacing: -.02em; }
+.p { font-size: 15px; color: var(--s500); line-height: 1.8; max-width: 520px; font-weight: 400; }
+.dark .h2 { color: white; }
+.dark .p { color: rgba(255,255,255,.55); }
+@media (max-width: 768px) { .h2 { font-size: 30px; } }

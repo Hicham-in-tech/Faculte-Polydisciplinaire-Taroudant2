@@ -1,0 +1,52 @@
+.hero { position: relative; height: 340px; display: flex; align-items: flex-end; overflow: hidden; }
+.heroImg { position: absolute; inset: 0; }
+.heroOv { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(26,79,138,.9) 0%, rgba(26,79,138,.6) 100%); }
+.heroContent { position: relative; z-index: 2; padding: 40px 48px; }
+.eyebrow { display: flex; align-items: center; gap: 9px; margin-bottom: 12px; }
+.eyeBar { width: 28px; height: 3px; background: var(--o400); }
+.eyebrow span { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .16em; color: var(--o400); }
+.h1 { font-family: var(--fd); font-size: 48px; font-weight: 800; color: white; margin-bottom: 8px; }
+.heroP { font-size: 15px; color: rgba(255,255,255,.65); font-weight: 300; max-width: 500px; }
+
+.content { padding: 0 48px 80px; max-width: 1100px; margin: 0 auto; }
+
+.deptSection {
+  margin-top: 56px;
+  border: 1px solid var(--border);
+  border-radius: 8px; overflow: hidden;
+}
+.deptHeader { display: grid; grid-template-columns: 280px 1fr; border-left: 5px solid var(--b900); }
+.deptImgWrap { position: relative; height: 240px; }
+.deptInfo { padding: 28px 32px; }
+.deptBadge { display: inline-block; color: white; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 3px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: .06em; }
+.deptName { font-family: var(--fd); font-size: 26px; font-weight: 800; color: var(--s900); margin-bottom: 4px; }
+.deptAr { font-size: 13px; color: var(--s500); margin-bottom: 12px; direction: rtl; text-align: left; }
+.deptDesc { font-size: 13.5px; color: var(--s500); line-height: 1.7; margin-bottom: 14px; }
+.deptMeta { font-size: 12px; color: var(--b700); font-weight: 600; }
+
+.tabs { display: flex; border-bottom: 1px solid var(--border); border-top: 1px solid var(--border); background: var(--s100); }
+.tab { padding: 11px 18px; font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--s500); cursor: pointer; border-bottom: 3px solid transparent; transition: all .15s; }
+.tab:hover { color: var(--b900); }
+.tabActive { color: var(--b900); border-bottom-color: var(--b900); background: white; }
+
+.formGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); }
+.formCard { background: white; cursor: pointer; text-decoration: none; display: block; transition: background .15s; }
+.formCard:hover { background: var(--s100); }
+.formCard:hover .formImg img { transform: scale(1.04); }
+.formImg { height: 130px; position: relative; overflow: hidden; }
+.formImg img { transition: transform .4s; }
+.formOv { position: absolute; inset: 0; background: linear-gradient(to top, rgba(15,23,42,.75) 0%, rgba(15,23,42,.1) 60%); }
+.fbadge { position: absolute; top: 0; left: 0; padding: 4px 9px; font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: white; }
+.bm { background: var(--b900); } .bl { background: var(--g900); } .bp { background: #4C1D95; }
+.formTitleOv { position: absolute; bottom: 8px; left: 10px; right: 10px; font-family: var(--fd); font-size: 13px; font-weight: 700; color: white; line-height: 1.3; }
+.formBody { padding: 10px 14px; }
+.formMeta { display: flex; gap: 12px; font-size: 11px; color: var(--s500); }
+
+@media (max-width: 900px) {
+  .heroContent { padding: 32px 20px; }
+  .h1 { font-size: 32px; }
+  .content { padding: 0 20px 60px; }
+  .deptHeader { grid-template-columns: 1fr; }
+  .deptImgWrap { height: 180px; }
+  .formGrid { grid-template-columns: repeat(2, 1fr); }
+}

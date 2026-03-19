@@ -1,0 +1,21 @@
+.sec { padding: 76px 48px; background: var(--white); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.imgWrap { position: relative; height: 420px; border-radius: 4px; overflow: hidden; }
+.badge {
+  position: absolute; bottom: 0; left: 0;
+  background: var(--g900); padding: 18px 22px;
+}
+.badgeNum { font-family: var(--fd); font-size: 44px; font-weight: 900; color: white; line-height: 1; }
+.badgeLbl { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: rgba(255,255,255,.6); margin-top: 3px; }
+.content {}
+.vals { margin-top: 30px; display: flex; flex-direction: column; gap: 18px; }
+.val { display: flex; gap: 14px; align-items: flex-start; }
+.valNum { font-family: var(--fd); font-size: 28px; font-weight: 900; color: var(--b100); line-height: 1; flex-shrink: 0; width: 40px; }
+.valBar { width: 3px; background: var(--b500); border-radius: 1px; align-self: stretch; flex-shrink: 0; }
+.valTitle { font-size: 14px; font-weight: 700; color: var(--s900); margin-bottom: 3px; }
+.valDesc { font-size: 13px; color: var(--s500); line-height: 1.6; }
+@media (max-width: 900px) {
+  .sec { padding: 56px 20px; }
+  .grid { grid-template-columns: 1fr; gap: 36px; }
+  .imgWrap { height: 280px; }
+}
